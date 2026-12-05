@@ -1,0 +1,51 @@
+# Xiaohongshu / RedNote
+# Section A: extracted from Extra_CN / Extra_CN_2 (original entries)
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,rednotecdn.com
+DOMAIN-SUFFIX,xhscdn.net
+# Section B: rule-repo supplements (blackmatrix7, v2fly geosite)
+DOMAIN-SUFFIX,fengkongcloud.com
+DOMAIN-SUFFIX,xhslink.com
+DOMAIN-SUFFIX,xhsrcdn.com
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-SUFFIX,rednote.com.my
+DOMAIN-SUFFIX,rnote.com
+DOMAIN-SUFFIX,redelight.cn
+DOMAIN-SUFFIX,askdiandian.com
+DOMAIN-SUFFIX,diandianlife.top
+# Section C: API & business subdomains from public capture data (HotKids RedNote module MITM hosts, V2EX capture whitelist, RedNote Android app string audit 2025-01)
+# Domestic xiaohongshu.com business hosts (covered by the suffix rule above; listed explicitly per API-domain requirement)
+DOMAIN,edith.xiaohongshu.com
+DOMAIN,ci.xiaohongshu.com
+DOMAIN,rec.xiaohongshu.com
+DOMAIN,so.xiaohongshu.com
+DOMAIN,search.xiaohongshu.com
+DOMAIN,www.xiaohongshu.com
+DOMAIN,live-room.xiaohongshu.com
+DOMAIN,live-feed.xiaohongshu.com
+DOMAIN,live-go.xiaohongshu.com
+DOMAIN,live-mall.xiaohongshu.com
+DOMAIN,redlive.xiaohongshu.com
+DOMAIN,mall.xiaohongshu.com
+DOMAIN,store.xiaohongshu.com
+DOMAIN,miniprogram.xiaohongshu.com
+DOMAIN,pages.xiaohongshu.com
+DOMAIN,picasso-static.xiaohongshu.com
+DOMAIN,fe.xiaohongshu.com
+DOMAIN,mediacloud.xiaohongshu.com
+DOMAIN,imstream.xiaohongshu.com
+DOMAIN,gslb.xiaohongshu.com
+DOMAIN,ark.xiaohongshu.com
+DOMAIN,ad.xiaohongshu.com
+DOMAIN,t-ads.xiaohongshu.com
+DOMAIN,cdn.xiaohongshu.com
+DOMAIN,img.xiaohongshu.com
+DOMAIN,agree.xiaohongshu.com
+DOMAIN,school.xiaohongshu.com
+# Overseas rnote.com API hosts
+DOMAIN,edith.rnote.com
+DOMAIN,ci.rnote.com
+DOMAIN,rec.rnote.com
+DOMAIN,so.rnote.com
+DOMAIN,www.rnote.com
