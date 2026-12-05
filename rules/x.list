@@ -45,9 +45,7 @@ DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN,accounts.spacex.ai
-DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,grok-sandbox.com
-DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,groksupport.com
 DOMAIN-SUFFIX,groktpcontent.com
@@ -60,26 +58,3 @@ DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
 
 # === 2026-12-05 X 域名补全：API / CDN / 服务主机名（均为文件内已有后缀的子域名，显式列出备查） ===
-DOMAIN,api.twitter.com
-DOMAIN,api.x.com
-DOMAIN,upload.twitter.com
-DOMAIN,stream.twitter.com
-DOMAIN,api-stream.twitter.com
-DOMAIN,syndication.twitter.com
-DOMAIN,publish.twitter.com
-DOMAIN,platform.twitter.com
-DOMAIN,analytics.twitter.com
-DOMAIN,ads.twitter.com
-DOMAIN,cards.twitter.com
-DOMAIN,pic.twitter.com
-DOMAIN,developer.twitter.com
-DOMAIN,developer.x.com
-DOMAIN,help.twitter.com
-DOMAIN,help.x.com
-DOMAIN,business.x.com
-DOMAIN,pro.x.com
-DOMAIN,pbs.twimg.com
-DOMAIN,video.twimg.com
-DOMAIN,abs.twimg.com
-DOMAIN,ton.twimg.com
-DOMAIN,twitter.map.fastly.net

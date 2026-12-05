@@ -8,9 +8,9 @@ RULE-SET,https://raw.githubusercontent.com/flamelei/surge-rules/main/rules/Netfl
 
 | 文件 | 条目 |
 | --- | ---: |
-| [ProxyLite.list](rules/ProxyLite.list) | 1755 |
-| [Meta.list](rules/Meta.list) | 584 |
-| [x.list](rules/x.list) | 70 |
+| [ProxyLite.list](rules/ProxyLite.list) | 1742 |
+| [Meta.list](rules/Meta.list) | 566 |
+| [x.list](rules/x.list) | 46 |
 | [Extra_Proxies.list](rules/Extra_Proxies.list) | 3 |
 | [ApplePush.list](rules/ApplePush.list) | 3 |
 | [GitHub.list](rules/GitHub.list) | 35 |
@@ -19,7 +19,7 @@ RULE-SET,https://raw.githubusercontent.com/flamelei/surge-rules/main/rules/Netfl
 | [DisneyPlus.list](rules/DisneyPlus.list) | 272 |
 | [YouTube.list](rules/YouTube.list) | 183 |
 | [Bilibili.list](rules/Bilibili.list) | 136 |
-| [Extra_AI.list](rules/Extra_AI.list) | 420 |
+| [Extra_AI.list](rules/Extra_AI.list) | 414 |
 | [Telegram.list](rules/Telegram.list) | 45 |
 | [Extra_Crypto.list](rules/Extra_Crypto.list) | 335 |
 | [Steam.list](rules/Steam.list) | 69 |
@@ -31,13 +31,13 @@ RULE-SET,https://raw.githubusercontent.com/flamelei/surge-rules/main/rules/Netfl
 | [Google.list](rules/Google.list) | 6788 |
 | [TikTok.list](rules/TikTok.list) | 36 |
 | [AdBlock.list](rules/AdBlock.list) | 3145 |
-| [Extra_CN.list](rules/Extra_CN.list) | 9392 |
+| [Extra_CN.list](rules/Extra_CN.list) | 9364 |
 | [Extra_CN_3.list](rules/Extra_CN_3.list) | 9 |
-| [WeChat.list](rules/WeChat.list) | 340 |
+| [WeChat.list](rules/WeChat.list) | 317 |
 | [LocalAreaNetwork.list](rules/LocalAreaNetwork.list) | 162 |
 | [ChinaCompanyIp.list](rules/ChinaCompanyIp.list) | 208 |
 | [GameDownload.list](rules/GameDownload.list) | 36 |
-| [Xiaohongshu.list](rules/Xiaohongshu.list) | 45 |
+| [Xiaohongshu.list](rules/Xiaohongshu.list) | 13 |
 
 ## 来源
 
