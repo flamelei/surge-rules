@@ -563,7 +563,6 @@ IP-CIDR,108.168.180.96/27,no-resolve
 IP-CIDR,108.168.254.65/32,no-resolve
 IP-CIDR,108.168.255.224/32,no-resolve
 IP-CIDR,108.168.255.227/32,no-resolve
-IP-CIDR,108.177.8.0/21,no-resolve
 IP-CIDR,119.235.224.0/24,no-resolve
 IP-CIDR,119.235.232.0/24,no-resolve
 IP-CIDR,119.235.236.0/23,no-resolve
