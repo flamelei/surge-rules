@@ -57,7 +57,6 @@ DOMAIN-SUFFIX,chorus.sh
 
 
 # Muse
-DOMAIN-SUFFIX,meta.ai
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,claude
@@ -111,7 +110,6 @@ DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN,cdn.openaimerge.com
 DOMAIN,api.jetbrains.cloud
 DOMAIN,frameworks.jetbrains.com
-DOMAIN-WILDCARD,scontent-*.xx.fbcdn.net
 DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN,pplx-res.cloudinary.com
