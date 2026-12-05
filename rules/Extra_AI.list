@@ -113,8 +113,6 @@ DOMAIN,api.jetbrains.cloud
 DOMAIN,frameworks.jetbrains.com
 DOMAIN-WILDCARD,scontent-*.xx.fbcdn.net
 DOMAIN-SUFFIX,ecto1usercontent.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,d3ssuo6fbvr.cloudfront.net
