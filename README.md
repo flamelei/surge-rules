@@ -8,7 +8,7 @@ RULE-SET,https://raw.githubusercontent.com/flamelei/surge-rules/main/rules/Netfl
 
 | 文件 | 条目 |
 | --- | ---: |
-| [ProxyLite.list](rules/ProxyLite.list) | 1757 |
+| [ProxyLite.list](rules/ProxyLite.list) | 1756 |
 | [Meta.list](rules/Meta.list) | 585 |
 | [x.list](rules/x.list) | 70 |
 | [Extra_Proxies.list](rules/Extra_Proxies.list) | 3 |
