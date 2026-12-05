@@ -43,8 +43,6 @@ IP-CIDR,198.18.0.0/15,no-resolve
 IP-CIDR6,::/128,no-resolve
 IP-CIDR6,ff00::/8,no-resolve
 DOMAIN,oasisauth.h3c.com
-DOMAIN,localhost.weixin.qq.com
-DOMAIN,localhost.work.weixin.qq.com
 DOMAIN,local.adguard.org
 DOMAIN-SUFFIX,localdomain
 DOMAIN-SUFFIX,example

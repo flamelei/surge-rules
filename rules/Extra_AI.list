@@ -47,19 +47,8 @@ PROCESS-NAME,Claude Code Helper
 PROCESS-NAME,Claude.exe
 
 # BardAI
-DOMAIN,ai.google.dev
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 
 # Gemini
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 
 # Copilot
 
@@ -72,17 +61,11 @@ DOMAIN-SUFFIX,meta.ai
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,claude
-DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,clau.de
-DOMAIN-SUFFIX,copilot.cloud.microsoft
-DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,jetbrains.ai
-DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,mistral.ai
-DOMAIN-SUFFIX,notebooklm.google
-DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,sentry.io
@@ -90,7 +73,6 @@ DOMAIN-SUFFIX,stripe.com
 DOMAIN-KEYWORD,colab
 DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,generativelanguage
-DOMAIN-SUFFIX,apis.google.com
 AND,((DOMAIN-KEYWORD,openaicom-api-), (DOMAIN-SUFFIX,azurefd.net))
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,livekit.cloud
@@ -120,22 +102,11 @@ IP-CIDR,153.61.224.0/22,no-resolve
 IP-CIDR,160.79.104.0/23,no-resolve
 IP-CIDR6,2607:6bc0::/48,no-resolve
 IP-ASN,399358,no-resolve
-DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN-SUFFIX,colab.dev
 DOMAIN,colab.new
-DOMAIN-SUFFIX,geller-pa.googleapis.com
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-KEYWORD,notebooklm.google
 DOMAIN-KEYWORD,labs.google
 DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
-DOMAIN-SUFFIX,smoot.apple.com
-DOMAIN,apple-relay.apple.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,cp4.cloudflare.com
-DOMAIN,guzzoni.apple.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN-SUFFIX,gateway.icloud.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN,cdn.openaimerge.com
 DOMAIN,api.jetbrains.cloud
@@ -144,13 +115,6 @@ DOMAIN-WILDCARD,scontent-*.xx.fbcdn.net
 DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
-DOMAIN-SUFFIX,muse.ai
-DOMAIN,auth.meta.com
-DOMAIN,imagine.meta.com
-DOMAIN,graph.facebook.com
-DOMAIN,www.bing.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN,origin-tracker.githubusercontent.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,d3ssuo6fbvr.cloudfront.net
@@ -162,56 +126,18 @@ DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,chatgpt.site
-DOMAIN-SUFFIX,gemini.google
-DOMAIN,api.github.com
-DOMAIN-SUFFIX,aistudio.google.com
-DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
-DOMAIN,daily-cloudcode-pa.googleapis.com
-DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,openai-api.arkoselabs.com
-DOMAIN-SUFFIX,openai.azure.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
-DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
 DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
-DOMAIN-SUFFIX,aiplatform.googleapis.com
-DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
-DOMAIN-SUFFIX,antigravity-pa.googleapis.com
-DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,antigravity.googleapis.com
-DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
-DOMAIN-SUFFIX,flow.google
-DOMAIN-SUFFIX,flow.google.com
-DOMAIN-SUFFIX,gemini.gstatic.com
-DOMAIN-SUFFIX,geminiweb-pa.clients.google.com
-DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com
-DOMAIN-SUFFIX,jules.google
-DOMAIN-SUFFIX,jules.google.com
-DOMAIN-SUFFIX,labs.google
-DOMAIN-SUFFIX,labs.google.com
-DOMAIN-SUFFIX,notebook.google.com
-DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
-DOMAIN-SUFFIX,notebooklm.googleapis.com
-DOMAIN-SUFFIX,opal.google
-DOMAIN-SUFFIX,opal.google.com
-DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com
-DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,copilot-stg.com
-DOMAIN-SUFFIX,copilot-telemetry-service.githubusercontent.com
-DOMAIN-SUFFIX,copilot-telemetry.githubusercontent.com
 DOMAIN-SUFFIX,copilot.com
-DOMAIN-SUFFIX,copilotprodattachments.blob.core.windows.net
 DOMAIN-SUFFIX,githubcopilot.net
-DOMAIN-SUFFIX,githubnext.com
-DOMAIN-SUFFIX,sydney.bing.com
 DOMAIN,ai-gateway.vercel.sh
 DOMAIN,api.ngc.nvidia.com
 DOMAIN,build.nvidia.com
 DOMAIN,idetoolkits.amazonwebservices.com
-DOMAIN,us-central1-xi-labs.cloudfunctions.net
 DOMAIN-SUFFIX,abacus.ai
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai21.com
@@ -222,7 +148,6 @@ DOMAIN-SUFFIX,allenai.org
 DOMAIN-SUFFIX,ampcode.ai
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,anthropic.ai
-DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,anyscale.com
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,api.nvidia.com
@@ -245,7 +170,6 @@ DOMAIN-SUFFIX,bfl.ai
 DOMAIN-SUFFIX,blackforestlabs.ai
 DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,braintrust.dev
-DOMAIN-SUFFIX,brightdata.com
 DOMAIN-SUFFIX,browserbase.com
 DOMAIN-SUFFIX,browserless.io
 DOMAIN-SUFFIX,captions.ai
@@ -268,7 +192,6 @@ DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,codeiumdata.com
 DOMAIN-SUFFIX,codepilot.ai
 DOMAIN-SUFFIX,coderabbit.ai
-DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io
 DOMAIN-SUFFIX,codewhisperer.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,cognition.ai
 DOMAIN-SUFFIX,cohere.ai
@@ -379,7 +302,6 @@ DOMAIN-SUFFIX,magnific.com
 DOMAIN-SUFFIX,manus.ai
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
-DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,meetgeek.ai
 DOMAIN-SUFFIX,mem.ai
 DOMAIN-SUFFIX,microsoft-copilot.com
@@ -468,7 +390,6 @@ DOMAIN-SUFFIX,speechify.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stablediffusionweb.com
-DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,sudowrite.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
@@ -487,7 +408,6 @@ DOMAIN-SUFFIX,tldv.io
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
 DOMAIN-SUFFIX,topazlabs.com
-DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,trychroma.com
 DOMAIN-SUFFIX,turbopuffer.com
